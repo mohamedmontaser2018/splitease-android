@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuildhh
+.cxx
+*.apk
+*.aab
+
+# Gradle wrapper jar is kept, but ignore other build artifacts
+app/build/
+build/
+out/
+
+# Robolectric / test artifacts
+*.log
